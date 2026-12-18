@@ -12,11 +12,11 @@
 - [ ] Win/lose states, HUD polish, and audio
 
 ## Prototype screenshots
-![Gameplay view 1](<img width="584" height="334" alt="screenshots:aisle" src="https://github.com/user-attachments/assets/7ba44ef8-7d60-4071-a395-3d666cf581df" />
+<img width="584" height="334" alt="screenshots:aisle" src="https://github.com/user-attachments/assets/ce10a88b-a57b-46b8-a7e8-f593172f61bb" />
 )
 *Third-person view in a dark supermarket aisle with fog, red ambient glow, bat equipped, and HUD indicators (health, stamina, `x5` item counter, controls).*
 
-![Gameplay view 2](<img width="567" height="317" alt="screenshots:search-shelf" src="https://github.com/user-attachments/assets/3ecd71c4-7f35-4e28-bb69-c845a9513436" />
+<img width="567" height="317" alt="screenshots:search-shelf" src="https://github.com/user-attachments/assets/3ecd71c4-7f35-4e28-bb69-c845a9513436" />
 )
 *Exploration near a shelf with the `[E] SEARCH SHELF` prompt, overhead lighting, and visible HUD.*
 
